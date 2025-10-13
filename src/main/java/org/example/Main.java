@@ -6,7 +6,7 @@ import java.util.stream.IntStream;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-       // problema1();
+        problema1();
         problema2();
     }
     public static void problema1() {
@@ -102,10 +102,10 @@ public class Main {
                     if(h==0) {
                         int d=o1.getPrenume().compareTo(o2.getPrenume());
                         if(d<0)
-                            return 1;
-                        return -1;
+                            return -1;
+                        return 1;
                     }
-                    return 1;
+                    return h;
                 }
                 return c;
             }
